@@ -1,0 +1,46 @@
+# ===== Données brutes et traitées (volumineuses, non publiées) =====
+data/
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.model
+
+# ===== Tables intermédiaires volumineuses =====
+# On garde les tables de synthèse, pas les 100 fichiers par épisode
+results/tables/episodes_min_distance_*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Secrets =====
+.env
+.env.*
+*.key
+*.pem
+*.crt
+credentials.json
+secrets.json
+
+# ===== Divers =====
+*.log
+*.tmp
+~$*

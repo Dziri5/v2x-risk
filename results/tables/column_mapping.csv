@@ -1,0 +1,13 @@
+position,nom_original,nom_court
+1,NodeID,NodeID
+2,Sender Position X,PosX
+3,Sender Position Y,PosY
+4,Sender Position Z,PosZ
+5,Sender Speed,Speed
+6,Sender Heading,Heading
+7,Sender Acceleration,Accel
+8,Sender Vehicle Length,Length
+9,Sender Vehicle Width,Width
+10,Timestamp,Timestamp
+11,Sender Vehicle Type,VehType
+12,Accident,Accident
